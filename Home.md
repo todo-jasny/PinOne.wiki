@@ -1,4 +1,4 @@
-# 🧩 Welcome to the PinOne Wiki
+# Welcome to the PinOne Wiki
 
 PinOne is an **open-source microcontroller platform** built for creativity, learning, and experimentation. It’s compact, simple, and made to be **expanded, remixed, and improved by the community**.
 
